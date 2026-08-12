@@ -1,0 +1,60 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "stridetrial"
+version = "0.1.0"
+description = "Evidence-first repeated-trial comparison for StrideLIO experiments"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "Apache-2.0" }
+authors = [{ name = "StrideTrial contributors" }]
+keywords = ["robotics", "hexapod", "experiment", "repeatability", "StrideLIO"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: Apache Software License",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering",
+]
+dependencies = ["numpy>=1.26,<2.3"]
+
+[project.optional-dependencies]
+dev = [
+  "build>=1.2",
+  "hatchling>=1.25",
+  "mypy>=1.11",
+  "pytest>=8.2",
+  "ruff>=0.6",
+]
+
+[project.scripts]
+stridetrial = "stridetrial.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/stridetrial"]
+
+[tool.hatch.build]
+include = ["src/stridetrial/**/*.py", "src/stridetrial/py.typed"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/stridetrial/report.py" = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+packages = ["stridetrial"]
+strict = true
