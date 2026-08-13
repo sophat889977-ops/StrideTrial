@@ -1,5 +1,7 @@
 # StrideTrial
 
+[中文用户手册](docs/USER_GUIDE.zh-CN.md) · [六组实验清单模板](docs/experiment.example.json)
+
 StrideTrial 是一个给腿式机器人实验做复核的小工具。它读取多份 StrideLIO 报告，检查某次安装、参数或速度调整，是否在多次配对试验中稳定改善了行走时的点云质量。
 
 它想解决的是一个很朴素的问题。

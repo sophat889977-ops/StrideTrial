@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "experiment": {
+    "name": "Unitree L2 减振安装复测",
+    "baseline": "original-mount",
+    "candidate": "damped-mount",
+    "primary_metric": "icp_rmse_median_m",
+    "minimum_practical_effect": 0.004,
+    "design": "blocked-paired-alternating-order"
+  },
+  "runs": [
+    {
+      "condition": "original-mount",
+      "block": "pair-01",
+      "scene": "indoor-corridor-a",
+      "order": 1,
+      "report": "reports/pair-01-original/report.json"
+    },
+    {
+      "condition": "damped-mount",
+      "block": "pair-01",
+      "scene": "indoor-corridor-a",
+      "order": 2,
+      "report": "reports/pair-01-damped/report.json"
+    },
+    {
+      "condition": "damped-mount",
+      "block": "pair-02",
+      "scene": "indoor-corridor-a",
+      "order": 1,
+      "report": "reports/pair-02-damped/report.json"
+    },
+    {
+      "condition": "original-mount",
+      "block": "pair-02",
+      "scene": "indoor-corridor-a",
+      "order": 2,
+      "report": "reports/pair-02-original/report.json"
+    },
+    {
+      "condition": "original-mount",
+      "block": "pair-03",
+      "scene": "indoor-corridor-a",
+      "order": 1,
+      "report": "reports/pair-03-original/report.json"
+    },
+    {
+      "condition": "damped-mount",
+      "block": "pair-03",
+      "scene": "indoor-corridor-a",
+      "order": 2,
+      "report": "reports/pair-03-damped/report.json"
+    },
+    {
+      "condition": "damped-mount",
+      "block": "pair-04",
+      "scene": "indoor-corridor-a",
+      "order": 1,
+      "report": "reports/pair-04-damped/report.json"
+    },
+    {
+      "condition": "original-mount",
+      "block": "pair-04",
+      "scene": "indoor-corridor-a",
+      "order": 2,
+      "report": "reports/pair-04-original/report.json"
+    },
+    {
+      "condition": "original-mount",
+      "block": "pair-05",
+      "scene": "indoor-corridor-a",
+      "order": 1,
+      "report": "reports/pair-05-original/report.json"
+    },
+    {
+      "condition": "damped-mount",
+      "block": "pair-05",
+      "scene": "indoor-corridor-a",
+      "order": 2,
+      "report": "reports/pair-05-damped/report.json"
+    },
+    {
+      "condition": "damped-mount",
+      "block": "pair-06",
+      "scene": "indoor-corridor-a",
+      "order": 1,
+      "report": "reports/pair-06-damped/report.json"
+    },
+    {
+      "condition": "original-mount",
+      "block": "pair-06",
+      "scene": "indoor-corridor-a",
+      "order": 2,
+      "report": "reports/pair-06-original/report.json"
+    }
+  ]
+}
